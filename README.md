@@ -4,6 +4,6 @@ Examen final
 Controlar las entradas y salidas
 # Datos de entrada
 # proceso
-# Salida
+# Salida 
 # Ejecucion del Programa:
 # Esteme sistema fue creado en visual estudio en el lenguaje C#
