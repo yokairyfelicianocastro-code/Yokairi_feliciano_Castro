@@ -10,7 +10,7 @@ Valida cada campo con ErrorProvider y muestra mensajes de alerta con MessageBox 
 Bloquea los datos del producto al registrarlo, suma o resta la existencia según el movimiento sin permitir salidas mayores a lo disponible, calcula el valor existencia × costo y revisa si toca reponer 
 # Salida  
 Muestra en pantalla la existencia actual y el valor del inventario en peso dominicano, junto con las alertas correspondientes y la opción de limpiar para un nuevo producto o salir
-# Ejecucion del Programa:
+# Ejecucion del Programa: 
 <img width="1152" height="598" alt="WhatsApp Image 2026-12-10 at 22 17 17" src="https://github.com/user-attachments/assets/71db28e1-275b-4024-ac2d-83cdb447eb46" />
 <img width="1137" height="598" alt="WhatsApp Image 2026-12-10 at 22 17 53" src="https://github.com/user-attachments/assets/fa6adc42-6b31-43f6-bd5f-f21226e47554" />
 <img width="1137" height="603" alt="WhatsApp Image 2026-12-10 at 22 18 37" src="https://github.com/user-attachments/assets/af4632a9-123d-48b7-804f-6b7eccf65b94" />
