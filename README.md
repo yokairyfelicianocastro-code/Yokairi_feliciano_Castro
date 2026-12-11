@@ -5,7 +5,7 @@ Este programa lleva el control del inventario de un producto en el almacén "La 
 # Datos de entrada
 Código de 3 dígitos, nombre del producto, costo, existencia inicial y stock mínimo.
 Cantidad de movimiento y tipo de operacion entrada o salida
-# proceso
+# proceso 
 Valida cada campo con ErrorProvider y muestra mensajes de alerta con MessageBox si hay errores,falta registrar el producto o se necesita confirmación,
 Bloquea los datos del producto al registrarlo, suma o resta la existencia según el movimiento sin permitir salidas mayores a lo disponible, calcula el valor existencia × costo y revisa si toca reponer 
 # Salida  
